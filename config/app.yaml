@@ -36,3 +36,5 @@ translations:
         search_label: Search
         search_placeholder: Search …
         search_no_results: No results
+origin: https://dev-michab.github.io
+base_path: /test-nera-page
