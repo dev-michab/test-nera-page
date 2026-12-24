@@ -1,0 +1,36 @@
+{
+    "name": "test-nera-page",
+    "version": "1.0.0",
+    "type": "module",
+    "private": true,
+    "scripts": {
+        "dev": "nera dev",
+        "build": "nera build",
+        "serve": "nera serve",
+        "validate": "nera validate",
+        "check": "nera build --check"
+    },
+    "dependencies": {
+        "@nera-static/nera": "^1.32.0",
+        "@nera-static/plugin-canonical-links": "^2.3.0",
+        "@nera-static/plugin-code-blocks": "^2.0.0",
+        "@nera-static/plugin-feed": "^1.1.0",
+        "@nera-static/plugin-images": "^1.1.0",
+        "@nera-static/plugin-navigation": "^3.2.0",
+        "@nera-static/plugin-page-pagination": "^2.5.0",
+        "@nera-static/plugin-search": "^3.0.0",
+        "@nera-static/plugin-sitemap": "^1.2.0",
+        "@nera-static/plugin-social-media-links": "^3.0.0",
+        "@nera-static/plugin-structured-data": "^2.0.0",
+        "@nera-static/plugin-tags": "^3.5.0",
+        "@nera-static/theme-blog": "^3.0.0"
+    },
+    "overrides": {
+        "js-beautify": {
+            "glob": "^14.0.2",
+            "editorconfig": {
+                "minimatch": "^11.0.1"
+            }
+        }
+    }
+}
